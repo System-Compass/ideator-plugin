@@ -1,2 +1,2 @@
 #!/bin/sh
-exec /Applications/Ideator.app/Contents/Helpers/ideator-mcp "$@"
+exec /Applications/Ideator.app/Contents/Helpers/ideator-mcp
