@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ideator",
+  "version": "1.0.0",
+  "description": "Reports the cards in Ideator, the sticky-note cards app for Mac, by deadline. Needs Ideator in /Applications.",
+  "author": {
+    "name": "System Labs LLC",
+    "url": "https://system-compass.com"
+  },
+  "homepage": "https://system-compass.com",
+  "license": "MIT",
+  "keywords": ["ideator", "cards", "deadlines", "mac"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Ideator",
+        "shortDescription": "Your cards, by deadline",
+        "longDescription": "Ask what is on your plate, and the report lists the dated cards on your Ideator desk first, soonest first, then the dated cards in Backlog, then the titles of the rest. The report only reads cards. Needs the Ideator app for Mac in /Applications.",
+        "developerName": "System Labs LLC",
+        "category": "Productivity",
+        "capabilities": ["Read"],
+        "websiteURL": "https://system-compass.com",
+        "defaultPrompt": [
+          "What's on my plate?",
+          "What's due this week?"
+        ]
+      }
+    }
+  }
+}

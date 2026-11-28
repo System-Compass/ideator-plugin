@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ideator",
+  "displayName": "Ideator",
+  "version": "1.0.0",
+  "description": "Reports the cards in Ideator, the sticky-note cards app for Mac, by deadline. Needs Ideator in /Applications.",
+  "author": {
+    "name": "System Labs LLC",
+    "url": "https://system-compass.com"
+  },
+  "homepage": "https://system-compass.com",
+  "license": "MIT",
+  "keywords": ["ideator", "cards", "deadlines", "mac"]
+}

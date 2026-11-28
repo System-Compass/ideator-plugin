@@ -1,0 +1,15 @@
+{
+  "name": "ideator-plugin",
+  "owner": {
+    "name": "System Labs LLC",
+    "url": "https://system-compass.com"
+  },
+  "description": "The Ideator plugin, which reports the cards in the Ideator app for Mac by deadline.",
+  "plugins": [
+    {
+      "name": "ideator",
+      "source": "./plugins/ideator",
+      "category": "productivity"
+    }
+  ]
+}

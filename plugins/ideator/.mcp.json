@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ideator": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/ideator-mcp.sh"
+    }
+  }
+}

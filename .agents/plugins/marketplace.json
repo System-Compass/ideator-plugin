@@ -1,0 +1,20 @@
+{
+  "name": "ideator-plugin",
+  "interface": {
+    "displayName": "Ideator"
+  },
+  "plugins": [
+    {
+      "name": "ideator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ideator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
