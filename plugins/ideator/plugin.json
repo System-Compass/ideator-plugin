@@ -20,6 +20,8 @@
         "category": "Productivity",
         "capabilities": ["Read"],
         "websiteURL": "https://system-compass.com",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
         "defaultPrompt": [
           "What's on my plate?",
           "What's due this week?"

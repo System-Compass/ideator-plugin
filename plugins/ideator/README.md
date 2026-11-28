@@ -52,7 +52,7 @@ To stop AI tools from reading your cards, open Ideator's Settings › MCP and tu
 
 ## What the plugin runs
 
-The plugin runs one script, `bin/ideator-mcp.sh`. The script starts `ideator-mcp`, a helper that ships inside `Ideator.app`. This repository holds no app code.
+The plugin runs one script, `scripts/ideator-mcp.sh`. The script starts `ideator-mcp`, a helper that ships inside `Ideator.app`. This repository holds no app code.
 
 ## License
 

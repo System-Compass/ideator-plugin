@@ -3,7 +3,7 @@
   "mcpServers": {
     "ideator": {
       "type": "stdio",
-      "command": "./bin/ideator-mcp.sh"
+      "command": "./scripts/ideator-mcp.sh"
     }
   }
 }
