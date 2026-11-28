@@ -16,13 +16,13 @@ The plugin starts the connector from `/Applications/Ideator.app`. If Ideator is 
 To install it in Claude Code, run this in your terminal:
 
 ```bash
-claude plugin install ideator --marketplace XingzhiC-starlight/ideator-plugin
+claude plugin install ideator --marketplace System-Compass/ideator-plugin
 ```
 
 To install it in Codex, add the marketplace, then add the plugin:
 
 ```bash
-codex plugin marketplace add XingzhiC-starlight/ideator-plugin
+codex plugin marketplace add System-Compass/ideator-plugin
 codex plugin add ideator@ideator-plugin
 ```
 
