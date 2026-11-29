@@ -2,31 +2,59 @@
 
 This plugin lets an AI tool report what is on your plate in Ideator, the sticky-note cards app for Mac. Ask what is due, and the AI tool lists the cards on your desk that have a deadline, soonest first, with their open checkboxes. Next come the Backlog cards that have a deadline, then the titles of the cards that have none. The report only reads your cards and never changes them.
 
-The plugin works in Claude Code and in Codex. It adds two things: Ideator's connector, which is an MCP server named `ideator`, and one skill, `report`.
+The plugin works in Claude Code, in Claude Desktop's Cowork and Code tabs, and in Codex. It adds two things: Ideator's connector, which is an MCP server named `ideator`, and one skill, `report`.
 
 ## What you need
 
 - The Ideator app for Mac, installed in `/Applications`. Get it from [the Ideator website](https://system-compass.com).
-- Claude Code, version 2.1.292 or later for the install command below, or Codex.
+- Claude Code, Claude Desktop or Codex.
 
 The plugin starts the connector from `/Applications/Ideator.app`. If Ideator is somewhere else, the connector doesn't start. In that case, open Ideator's Settings › AI Tools › "Other ways to connect" and follow the steps there instead of installing this plugin.
 
-## Install the plugin
+## Install
 
-To install it in Claude Code, run this in your terminal:
+You need the Ideator app for Mac in `/Applications`. Then follow the steps for the AI tool you use.
+
+### Claude Code in Terminal
+
+Run this in Terminal. It needs Claude Code 2.1.292 or later.
 
 ```bash
 claude plugin install ideator --marketplace System-Compass/ideator-plugin
 ```
 
-To install it in Codex, add the marketplace, then add the plugin:
+If Terminal answers `command not found: claude`, your Mac doesn't have Claude Code's terminal command. Follow the Claude Desktop steps below, or [install Claude Code](https://code.claude.com/docs/en/setup) and run the command in a new Terminal window.
+
+### Claude Desktop, in the Cowork or Code tab
+
+1. Open **Customize**, then **Plugins**. In Cowork, open the Cowork tab first.
+2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Enter `System-Compass/ideator-plugin`.
+4. Install **Ideator** from the list.
+
+If the card tools don't appear in a new session, follow the Chat tab steps instead.
+
+### Claude Desktop, in the Chat tab
+
+The Chat tab doesn't run a plugin's connector, so connect Ideator directly:
+
+1. In Ideator, open Settings › AI Tools and click "Other ways to connect".
+2. Click **Claude Desktop**. Ideator copies the setup.
+3. In Claude Desktop, open Settings › Developer › Edit Config and paste the setup into the file. If the file already has `"mcpServers"`, add only the `"ideator"` entry to it.
+4. Quit and reopen Claude Desktop.
+
+Claude can then add cards and read them. These steps don't install the `report` skill, but asking "What's due?" still works.
+
+### Codex
+
+Add the marketplace, then add the plugin:
 
 ```bash
 codex plugin marketplace add System-Compass/ideator-plugin
 codex plugin add ideator@ideator-plugin
 ```
 
-Start a new session after you install, so that the tool loads the skill and the connector.
+After any of these, start a new session so that the tool loads Ideator.
 
 ## Get a report
 
