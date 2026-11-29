@@ -2,11 +2,11 @@
 
 This plugin lets an AI tool report what is on your plate in Ideator, the sticky-note cards app for Mac. Ask what is due, and the AI tool lists the cards on your desk that have a deadline, soonest first, with their open checkboxes. Next come the Backlog cards that have a deadline, then the titles of the cards that have none. The report only reads your cards and never changes them.
 
-The plugin works in Claude Code, in Claude Desktop's Cowork and Code tabs, and in Codex. It adds two things: Ideator's connector, which is an MCP server named `ideator`, and one skill, `report`.
+The plugin works in Claude Code, in Claude Desktop's Cowork and Code tabs, and in Codex. It adds two things: Ideator's connector, which is an MCP server named `ideator`, and one skill, `report`. The connector has two tools. The report reads your cards with `list_cards`, and `add_card` adds a card when you ask for one.
 
 ## What you need
 
-- The Ideator app for Mac, installed in `/Applications`. Get it from [the Ideator website](https://system-compass.com).
+- The Ideator app for Mac, installed in `/Applications`. Ideator is a paid app for macOS 15 or later. Get it from [the Ideator website](https://system-compass.com).
 - Claude Code, Claude Desktop or Codex.
 
 The plugin starts the connector from `/Applications/Ideator.app`. If Ideator is somewhere else, the connector doesn't start. In that case, open Ideator's Settings › AI Tools › "Other ways to connect" and follow the steps there instead of installing this plugin.
@@ -56,6 +56,12 @@ codex plugin add ideator@ideator-plugin
 
 After any of these, start a new session so that the tool loads Ideator.
 
+## What to ask
+
+- "What's on my plate?" The AI tool reports your cards by deadline.
+- "What's due this week?" The AI tool reads the same cards and answers from them.
+- "Put this in Ideator: call the plumber, due Friday." The AI tool adds a card with that title and deadline.
+
 ## Get a report
 
 Ask "What's on my plate?" or "What's due?" In Claude Code, you can also type `/ideator:report`.
@@ -68,19 +74,39 @@ The report has three parts:
 
 The label "This week" runs through the coming Sunday. Archive stays out of the report unless you ask about it. The AI tool uses the date on your Mac, not its own idea of the date.
 
+## Add a card
+
+Ask the AI tool to put something in Ideator. It adds one card to your stack, with the title you gave and, if you gave them, text, a color and a deadline. Ideator tells AI tools to add a card only when you ask. An AI tool can't edit, move or delete a card through Ideator.
+
 ## What the AI tool reads and sends
 
 When you ask for a report, the AI tool reads the text of your Current and Backlog cards, and of your Archive cards if you ask about them. That includes each card's title, deadline, color and checkboxes. The AI tool sends what it reads to its own servers, under its own terms. Ideator itself sends nothing.
 
-The connector also lets an AI tool add a card. Ideator tells AI tools to add one only when you ask. The report never adds or changes cards.
+When you ask for a card, the AI tool gives Ideator the card's title and text, and Ideator saves the card as a file on your Mac. The report never adds or changes cards.
 
-## Turn reading off
+The plugin stores nothing and contacts no server. The connector reaches Ideator on your Mac only. Ideator's [Privacy Policy](https://system-compass.com/privacy/) says what the app itself sends.
 
-To stop AI tools from reading your cards, open Ideator's Settings › AI Tools and turn off "Let AI tools read cards". The report then tells you that reading is off, and reads nothing.
+## Turn reading or adding off
+
+To stop AI tools from reading your cards, open Ideator's Settings › AI Tools and turn off "Let AI tools read cards". The report then tells you that reading is off, and reads nothing. To stop AI tools from adding cards, turn off "Let AI tools add cards" in the same place.
 
 ## What the plugin runs
 
 The plugin runs one script, `scripts/ideator-mcp.sh`. The script starts `ideator-mcp`, a helper that ships inside `Ideator.app`. This repository holds no app code.
+
+## If something goes wrong
+
+- **The AI tool says the `ideator` connector is missing or didn't start.** Ideator isn't in `/Applications`. Move it there and start a new session, or follow Ideator's Settings › AI Tools › "Other ways to connect".
+- **It says to press a button in Ideator.** Ideator's welcome window is waiting. Click its button, then ask again.
+- **It says reading or adding is turned off.** Turn on "Let AI tools read cards" or "Let AI tools add cards" in Ideator's Settings › AI Tools.
+- **It says Ideator is read-only.** A read-only Ideator can't add cards. Ideator's Settings › License says why. The report still works.
+- **It says the running Ideator is older, or it has no `list_cards` tool.** Choose Check for Updates in Ideator's menu, then quit Ideator and open it again.
+
+## Help and privacy
+
+- Help with Ideator and its AI tools settings: [Ideator Support](https://system-compass.com/support/#ai-tools)
+- Questions, and reports of a security problem in the plugin or the app: support@system-compass.com
+- [Privacy Policy](https://system-compass.com/privacy/) and [Terms of Use](https://system-compass.com/terms/)
 
 ## License
 
