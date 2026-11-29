@@ -18,9 +18,9 @@ Read the user's cards from the `ideator` MCP server and list them by deadline.
 
 ## If a call fails
 
-- If the `ideator` server is missing or fails to start, say that the plugin needs Ideator in /Applications, and that Ideator's Settings › MCP › "Other ways to connect" covers other places. Stop.
+- If the `ideator` server is missing or fails to start, say that the plugin needs Ideator in /Applications, and that Ideator's Settings › AI Tools › "Other ways to connect" covers other places. Stop.
 - If the `ideator` server has no `list_cards` tool, tell the user to update Ideator. Stop.
-- If the reply is the error `Reading is turned off in Ideator's Settings › MCP`, tell the user to turn on "Let AI tools read cards" in Ideator's Settings › MCP. Stop.
+- If the reply is an error that starts `Reading is turned off`, tell the user to turn on "Let AI tools read cards" in Ideator's Settings › AI Tools. Stop.
 - For any other error, tell the user what went wrong in plain words.
 
 ## Label each dated card

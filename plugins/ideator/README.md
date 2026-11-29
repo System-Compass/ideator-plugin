@@ -9,7 +9,7 @@ The plugin works in Claude Code and in Codex. It adds two things: Ideator's conn
 - The Ideator app for Mac, installed in `/Applications`. Get it from [the Ideator website](https://system-compass.com).
 - Claude Code, version 2.1.292 or later for the install command below, or Codex.
 
-The plugin starts the connector from `/Applications/Ideator.app`. If Ideator is somewhere else, the connector doesn't start. In that case, open Ideator's Settings › MCP › "Other ways to connect" and follow the steps there instead of installing this plugin.
+The plugin starts the connector from `/Applications/Ideator.app`. If Ideator is somewhere else, the connector doesn't start. In that case, open Ideator's Settings › AI Tools › "Other ways to connect" and follow the steps there instead of installing this plugin.
 
 ## Install the plugin
 
@@ -48,7 +48,7 @@ The connector also lets an AI tool add a card. Ideator tells AI tools to add one
 
 ## Turn reading off
 
-To stop AI tools from reading your cards, open Ideator's Settings › MCP and turn off "Let AI tools read cards". The report then tells you that reading is off, and reads nothing.
+To stop AI tools from reading your cards, open Ideator's Settings › AI Tools and turn off "Let AI tools read cards". The report then tells you that reading is off, and reads nothing.
 
 ## What the plugin runs
 
