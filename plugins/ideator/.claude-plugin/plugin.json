@@ -3,7 +3,7 @@
   "name": "ideator",
   "displayName": "Ideator",
   "version": "1.0.0",
-  "description": "Reports the cards in Ideator, the sticky-note cards app for Mac, by deadline. Needs Ideator in /Applications.",
+  "description": "Reports the cards in Ideator, the sticky-note cards app for Mac, by deadline, and adds a card when you ask. Needs the Ideator app in /Applications.",
   "author": {
     "name": "System Labs LLC",
     "url": "https://system-compass.com"
@@ -16,5 +16,8 @@
   "supportUrl": "https://system-compass.com/support/",
   "privacyPolicyUrl": "https://system-compass.com/privacy/",
   "termsOfServiceUrl": "https://system-compass.com/terms/",
+  "network": {
+    "hosts": []
+  },
   "keywords": ["ideator", "cards", "deadlines", "mac"]
 }

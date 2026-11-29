@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ideator",
   "version": "1.0.0",
-  "description": "Reports the cards in Ideator, the sticky-note cards app for Mac, by deadline. Needs Ideator in /Applications.",
+  "description": "Reports the cards in Ideator, the sticky-note cards app for Mac, by deadline, and adds a card when you ask. Needs the Ideator app in /Applications.",
   "author": {
     "name": "System Labs LLC",
     "url": "https://system-compass.com"
@@ -16,10 +16,10 @@
       "interface": {
         "displayName": "Ideator",
         "shortDescription": "Your cards, by deadline",
-        "longDescription": "Ask what is on your plate, and the report lists the dated cards on your Ideator desk first, soonest first, then the dated cards in Backlog, then the titles of the rest. The report only reads cards. Needs the Ideator app for Mac in /Applications.",
+        "longDescription": "Ask what is on your plate, and the report lists the dated cards on your Ideator desk first, soonest first, then the dated cards in Backlog, then the titles of the rest. The report only reads cards. Ask to put something in Ideator, and a new card goes on your stack. Nothing here edits, moves or deletes a card. Needs the Ideator app for Mac in /Applications, so it works only on that Mac.",
         "developerName": "System Labs LLC",
         "category": "Productivity",
-        "capabilities": ["Read"],
+        "capabilities": ["Read", "Write"],
         "websiteURL": "https://system-compass.com",
         "supportURL": "https://system-compass.com/support/",
         "privacyPolicyURL": "https://system-compass.com/privacy/",
@@ -28,7 +28,8 @@
         "logo": "./assets/icon.png",
         "defaultPrompt": [
           "What's on my plate?",
-          "What's due this week?"
+          "What's due this week?",
+          "Put this in Ideator: call the plumber, due Friday."
         ]
       }
     }
