@@ -9,7 +9,12 @@
     "url": "https://system-compass.com"
   },
   "homepage": "https://system-compass.com",
+  "repository": "https://github.com/System-Compass/ideator-plugin",
   "license": "MIT",
   "icon": "./assets/icon.png",
+  "documentationUrl": "https://system-compass.com/support/#ai-tools",
+  "supportUrl": "https://system-compass.com/support/",
+  "privacyPolicyUrl": "https://system-compass.com/privacy/",
+  "termsOfServiceUrl": "https://system-compass.com/terms/",
   "keywords": ["ideator", "cards", "deadlines", "mac"]
 }
