@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ideator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reports the cards in Ideator, the sticky-note cards app for Mac, by deadline, and adds a card when you ask. Needs the Ideator app in /Applications.",
   "author": {
     "name": "System Labs LLC",
