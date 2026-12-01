@@ -16,8 +16,5 @@
   "supportUrl": "https://system-compass.com/support/",
   "privacyPolicyUrl": "https://system-compass.com/privacy/",
   "termsOfServiceUrl": "https://system-compass.com/terms/",
-  "network": {
-    "hosts": []
-  },
   "keywords": ["ideator", "cards", "deadlines", "mac"]
 }
