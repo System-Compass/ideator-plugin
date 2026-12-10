@@ -27,14 +27,16 @@ If the card tools don't appear in a new session, follow the Chat tab steps inste
 
 ### Claude Desktop, in the Chat tab
 
-The Chat tab doesn't run a plugin's connector, so connect Ideator directly:
+The Chat tab doesn't run a plugin's connector, so install Ideator's extension instead:
 
-1. In Ideator, open Settings › AI Tools and click "Other ways to connect".
-2. Click **Claude Desktop**. Ideator copies the setup.
-3. In Claude Desktop, open Settings › Developer › Edit Config and paste the setup into the file. If the file already has `"mcpServers"`, add only the `"ideator"` entry to it.
-4. Quit and reopen Claude Desktop.
+1. In Ideator, open Settings › AI Tools.
+2. Under "Connect an AI tool", click **Claude Desktop**. Claude Desktop opens Ideator's extension.
+3. In Claude Desktop, click **Install**.
+4. Start a new chat.
 
-Claude can then add cards and read them. These steps don't install the `report` skill, but asking "What's due?" still works.
+Claude can then add cards and read them. The extension doesn't include the `report` skill, but asking "What's due?" still works.
+
+If "Connect an AI tool" has no Claude Desktop button, choose Check for Updates in Ideator's menu. If the button is dimmed, move Ideator to Applications and open it from there. To set Claude Desktop up by hand instead, click "Other ways to connect", then **Claude Desktop**. The line under the buttons says where to paste what Ideator copies.
 
 ### Codex
 
