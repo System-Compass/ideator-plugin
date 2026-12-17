@@ -5,7 +5,7 @@ description: Report the user's Ideator cards by deadline. Read-only. Use only wh
 
 # Report Ideator cards by deadline
 
-Read the user's cards from the `ideator` MCP server and list them by deadline.
+Read the user's cards from Ideator's MCP server, which is named `ideator` or `Ideator`, and list them by deadline. This plugin doesn't include the server. The user connects it from the Ideator app.
 
 ## Get the cards
 
@@ -18,8 +18,8 @@ Read the user's cards from the `ideator` MCP server and list them by deadline.
 
 ## If a call fails
 
-- If the `ideator` server is missing or fails to start, say that the plugin needs Ideator in /Applications, and that Ideator's Settings › AI Tools › "Other ways to connect" covers other places. Stop.
-- If the `ideator` server has no `list_cards` tool, tell the user to update Ideator. Stop.
+- If the server is missing or fails to start, say that Ideator isn't connected here, and give the steps for the app in use. For Claude Desktop: in Ideator's Settings › AI Tools, click Claude Desktop, then click Install in Claude Desktop. For Claude Code in Terminal: in Ideator's Settings › AI Tools, click "Other ways to connect", then Claude Code, and paste the copied command into Terminal. Then the user starts a new chat or session. Stop.
+- If the server has no `list_cards` tool, tell the user to update Ideator. Stop.
 - If the reply is an error that starts `Reading is turned off`, tell the user to turn on "Let AI tools read cards" in Ideator's Settings › AI Tools. Stop.
 - For any other error, tell the user what went wrong in plain words.
 
