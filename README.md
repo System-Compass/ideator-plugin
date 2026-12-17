@@ -11,7 +11,7 @@ The full plugin, which brings its own connector and also works in Codex, is on t
 | `.claude-plugin/marketplace.json` | The Claude Code marketplace, which lists the plugin. |
 | `plugins/ideator/.claude-plugin/plugin.json` | The plugin manifest. |
 | `plugins/ideator/skills/report/SKILL.md` | The `report` skill. |
-| `plugins/ideator/assets/` | Ideator's icon. |
+| `plugins/ideator/.claude-plugin/icon.png` | Ideator's icon. |
 
 Keep this branch's version lower than the version on `main`, so that moving the directory listing to `main` is an update. To check the files, run `claude plugin validate .` and `claude plugin validate plugins/ideator --profile directory --strict`.
 
